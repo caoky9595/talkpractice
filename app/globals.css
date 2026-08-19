@@ -1,26 +1,67 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #faf7f0;
+  --foreground: #2b2621;
+  --muted-foreground: #7a7268;
+  --card: #ffffff;
+  --border: #e7e0d2;
+  --accent: #c2673f;
+  --accent-hover: #aa5733;
+  --accent-foreground: #fff9f4;
+  --success: #4b7a57;
+  --success-bg: #e6efe4;
+  --warning: #a57a24;
+  --warning-bg: #f4ead2;
+  --danger: #b14a3c;
+  --danger-bg: #f5e3de;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-muted: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-success-bg: var(--success-bg);
+  --color-warning: var(--warning);
+  --color-warning-bg: var(--warning-bg);
+  --color-danger: var(--danger);
+  --color-danger-bg: var(--danger-bg);
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-source-serif);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #211d18;
+    --foreground: #f0eae0;
+    --muted-foreground: #a79e90;
+    --card: #2a2520;
+    --border: #3b342b;
+    --accent: #dd8055;
+    --accent-hover: #e89670;
+    --accent-foreground: #241209;
+    --success: #7fb88f;
+    --success-bg: rgba(127, 184, 143, 0.12);
+    --warning: #d9ae5c;
+    --warning-bg: rgba(217, 174, 92, 0.12);
+    --danger: #e08072;
+    --danger-bg: rgba(224, 128, 114, 0.12);
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-foreground);
 }
